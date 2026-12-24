@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Nasser Alrayes. I build tools that make IT work easier." width="100%">
+<img src="assets/top.svg" alt="Nasser Alrayes. Location: Saudi Arabia. Focus: IT support, networks, security. Languages: PowerShell, JavaScript, PHP, Java, HTML, CSS, Arabic, English." width="100%">
 
 <p align="center">
 <a href="https://github.com/iN4sser/IT-Support-Toolkit"><img src="assets/toolkit.svg" alt="IT Support Toolkit: 20 Windows repair and diagnostic tools in one PowerShell script" width="49%"></a>
