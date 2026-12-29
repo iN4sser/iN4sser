@@ -1,8 +1,8 @@
 <img src="assets/top.svg" alt="Nasser Alrayes. Location: Saudi Arabia. Focus: IT support, networks, security. Languages: PowerShell, JavaScript, PHP, Java, HTML, CSS, Arabic, English." width="100%">
 
 <p align="center">
-<a href="https://github.com/iN4sser/tactical-board"><img src="assets/tactical-board.svg" alt="Tactical Board: a free tactics board for coaches in 16 sports. Animate the move, watch it in 3D and send it as a video. For Windows, macOS and Linux" width="98.5%"></a>
-<a href="https://github.com/iN4sser/oasis-kit"><img src="assets/oasis-kit.svg" alt="Oasis Kit: 80+ everyday tools in one desktop app, in English and Arabic" width="49%"></a>
+<a href="https://github.com/iN4sser/Tactical-Board"><img src="assets/tactical-board.svg" alt="Tactical Board: a free tactics board for coaches in 16 sports. Animate the move, watch it in 3D and send it as a video. For Windows, macOS and Linux" width="98.5%"></a>
+<a href="https://github.com/iN4sser/Oasis-Kit"><img src="assets/oasis-kit.svg" alt="Oasis Kit: 80+ everyday tools in one desktop app, in English and Arabic" width="49%"></a>
 <a href="https://github.com/iN4sser/SpareSeat"><img src="assets/spareseat.svg" alt="SpareSeat: joins your Teams, Google Meet and Zoom meetings as a guest and writes down what was said" width="49%"></a>
 <a href="https://github.com/iN4sser/IT-Support-Toolkit"><img src="assets/toolkit.svg" alt="IT Support Toolkit: 20 Windows repair and diagnostic tools in one PowerShell script" width="49%"></a>
 <a href="https://github.com/iN4sser/Huawei-5G-CPE-Pro-2-Mod"><img src="assets/huawei.svg" alt="Huawei 5G Router Mod: brings back the settings Huawei hides on its 5G CPE Pro 2 page" width="49%"></a>
