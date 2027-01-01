@@ -5,7 +5,7 @@
 <a href="https://github.com/iN4sser/Oasis-Kit"><img src="assets/oasis-kit.svg" alt="Oasis Kit: 80+ everyday tools in one desktop app, in English and Arabic" width="49%"></a>
 <a href="https://github.com/iN4sser/SpareSeat"><img src="assets/spareseat.svg" alt="SpareSeat: joins your Teams, Google Meet and Zoom meetings as a guest and writes down what was said" width="49%"></a>
 <a href="https://github.com/iN4sser/IT-Support-Toolkit"><img src="assets/toolkit.svg" alt="IT Support Toolkit: 20 Windows repair and diagnostic tools in one PowerShell script" width="49%"></a>
-<a href="https://github.com/iN4sser/Huawei-5G-CPE-Pro-2-Mod"><img src="assets/huawei.svg" alt="Huawei 5G Router Mod: brings back the settings Huawei hides on its 5G CPE Pro 2 page" width="49%"></a>
+<a href="https://github.com/iN4sser/Motion-Bazaar"><img src="assets/motion-bazaar.svg" alt="Motion Bazaar: 350 small interactive pieces for web pages. Play with them, then copy the code" width="49%"></a>
 </p>
 
 <p align="center">Found a bug or have an idea? Open an issue on the project, or find me on <a href="https://www.linkedin.com/in/in4sser">LinkedIn</a>.</p>
